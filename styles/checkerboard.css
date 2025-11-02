@@ -1,0 +1,23 @@
+table {
+  border: 1px solid black;
+}
+
+td {
+  width: 100px;
+  height: 100px;
+}
+
+/* nth-child:() Styles based off of the parameter, like odd, even, 1(only the first), 3n (for every 3rd), you can even do 3n+3 etc for more complex patterns */
+
+/* If the row and col are both odd, make the tile black */
+tr:nth-child(odd) td:nth-child(odd){
+  background-color: black;
+}
+
+/* If the row and col are both even, make the tile black   */
+tr:nth-child(even) td:nth-child(even){
+    background-color: black;
+} 
+
+/* The other tiles are white by default */
+
